@@ -16,7 +16,7 @@ The second way is to empty the time series (see below) and let loggertodb re-upl
 
 Currently it's a bit tricky.
 
-1. Create an empty file (e.g. on Windows, right-click somewhere on your Desktop or in a folder, and select "New, Text Document").
+1. Create a file that contains only a newline character (e.g. on Windows, open Notepad, hit Enter to enter an empty line, and save the file.)
 1. Upload this file as if it was time series data, selecting "Discard any already existing data and replace them with this file".
 
 ![Screenshot](https://i.imgur.com/pcS5XBs.png)
